@@ -111,3 +111,7 @@
 
 - Atwood Magazine 楽曲ピッチ（blog/magazine）: submitted 2026-11-28（13:00ループで送信。公式 Pitching Us で無料メールピッチ・権利要求なし・AI拒否記載なしを確認、Spotifyリンクで Today's Song 検討依頼、送信済み確認済み。再送禁止）
 - Red Devil Radio 楽曲提出（radio）: presented 2026-11-28（今日の一手）。公式確認: 初回1曲無料・権利保持・非独占・削除リクエスト可・放送保証なし。提出にはアーティストアカウント作成＋メール認証が必要で、パスワード設定は本人の手番。入力文案は templates/pitches.md (q) https://reddevilradio.com/artists.html
+
+| PlaylistDock 追加提出（2026-11-29分） | プレイリスト | なし（判断目安2026-12-29） | 無料 | 実施済み（2026-11-29 Muse提出） | Universe Sounds All Genres New Music（144）／ New Release 2026 - Future Hits（159）。確認文言あり。2026-11-17分に No Skips, All Hits Emotional & Dark Pop／LoFi Bossa Nova が含まれることも確認 https://playlistdock.com/ |
+| AISA Radio ALPS 楽曲登録 | ラジオ | なし | 無料 | 未着手（保留・要本人判断） | 公式確認（2026-11-29）: 登録無料・審査なしで放送候補、著作権は保持・非独占・解約可。ただしアーティスト規約第5条のライセンスが royalty-free と明記のため停止条件に該当し自動提出せず。アカウント作成（パスワード設定）も本人の手番 https://aisa.radioalps.com/music/en |
+| BTD Radio 楽曲提出 | ラジオ | なし | 無料 | 未着手（保留・要本人判断） | 公式確認（2026-11-29）: 無料提出・人間制作の曲は受付可、MP3アップロード（15MBまで）。ただし提出条件に「ロイヤリティ支払い・金銭補償はできない」と明記があり、ロイヤリティフリーに近い条件として本人判断に回す https://btdradio.com/submit-music/ |
