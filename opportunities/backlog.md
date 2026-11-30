@@ -126,7 +126,7 @@
 ## 2026-11-30 追加スイープ（本人の依頼による追加実行）
 - Eden Underground Radio 楽曲提出（radio）: submitted 2026-11-30。新規発見。米NY州の個人運営24/7ネットラジオ（Country/Grunge/Pop）。公式サイトで書面許可制・無料・スピンレポートありを確認し、公式メール edenundergroundradio@gmail.com へ原盤MP3＋ジャケット添付で送信、送信完了を確認。AI利用なしと明記。再送禁止 https://edenundergroundradio.com/
 - Nehestrat FM 楽曲提出（状態更新）: submitted 2026-11-30。公式ブログ（2026-11-29）で無料メール提出（nexmoko@gmail.com）が公式案内され、アドレスも公式連絡先として確認済みだったため提出。原盤MP3＋ジャケット添付、送信完了を確認。有料ポータルは任意のプロモーション枠として切り分け。再送禁止
-- Wild Dogs Radio 楽曲提出（radio）: 提出試行済み（2026-11-30・送信結果の最終確認待ち）。公式提出ページで常時無料・全ジャンル・著作権移転なし・Live365のロイヤリティ報告を確認し、office@wilddogsradio.com へ原盤MP3＋ジャケット添付で送信を実行。成否の最終確認まで再送しない https://wilddogsradio.com/music-submissions/
+- Wild Dogs Radio 楽曲提出（radio）: submitted 2026-11-30。公式提出ページで常時無料・全ジャンル・著作権移転なし・Live365のロイヤリティ報告を確認し、office@wilddogsradio.com へ原盤MP3＋ジャケット添付で送信、送信済みフォルダで確認済み。再送禁止 https://wilddogsradio.com/music-submissions/
 - Indie Gems 楽曲提出（blog）: pending（2026-11-30: 文面準備済み・送信の承認時間切れで未送信）。英国ブログ、公式ページで無料メール提出（submit@indiegems.co.uk、リンクのみ）を確認、indie pop／SSW志向で適合高。本人の承認が取れれば送信できる http://indiegems.co.uk/submit-your-music/
 - Loku 提出（状態更新）: 条件確認の問い合わせメール（リンクのみ）を用意したが、送信の承認が時間切れで未送信。本人の承認が取れれば送信する
 - SpinGrey プレイリスト提出（状態更新）: 見送り（2026-11-30確認: 提出はPatreon経由で有料メンバーシップ前提のため）
