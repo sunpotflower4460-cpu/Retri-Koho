@@ -115,3 +115,10 @@
 | PlaylistDock 追加提出（2026-11-29分） | プレイリスト | なし（判断目安2026-12-29） | 無料 | 実施済み（2026-11-29 Muse提出） | Universe Sounds All Genres New Music（144）／ New Release 2026 - Future Hits（159）。確認文言あり。2026-11-17分に No Skips, All Hits Emotional & Dark Pop／LoFi Bossa Nova が含まれることも確認 https://playlistdock.com/ |
 | AISA Radio ALPS 楽曲登録 | ラジオ | なし | 無料 | 未着手（保留・要本人判断） | 公式確認（2026-11-29）: 登録無料・審査なしで放送候補、著作権は保持・非独占・解約可。ただしアーティスト規約第5条のライセンスが royalty-free と明記のため停止条件に該当し自動提出せず。アカウント作成（パスワード設定）も本人の手番 https://aisa.radioalps.com/music/en |
 | BTD Radio 楽曲提出 | ラジオ | なし | 無料 | 未着手（保留・要本人判断） | 公式確認（2026-11-29）: 無料提出・人間制作の曲は受付可、MP3アップロード（15MBまで）。ただし提出条件に「ロイヤリティ支払い・金銭補償はできない」と明記があり、ロイヤリティフリーに近い条件として本人判断に回す https://btdradio.com/submit-music/ |
+- Indie Dependent 楽曲提出（blog/radio）: submitted 2026-11-30（13:00ループ。公式ガイドラインで無料メール提出・MP3添付可・権利要求なしを確認、原盤320kbps MP3添付で brookenrecordblog@gmail.com へ送信、送信済み確認済み。再送禁止） https://indie-dependent.com/submit-music/
+- Nehestrat FM 楽曲提出（radio）: pending（新規候補 2026-11-30・保留: 公式提出ポータルは有料プロモーションのみ $20〜$50 で無料枠なし。ブログの無料メール案内と公式条件が一致せず、権利条件も未確認のため提出しない） https://www.nehestrat.com/
+- Red Devil Radio 楽曲提出（状態更新 2026-11-30）: 本人判断待ちへ変更（提出規約第3条に royalty-free 許諾あり、停止条件に該当。2026-11-28提示の今日の一手は取り下げ。出典: Dots msg72＋公式直接確認）
+- Battle de egg 2027 受付確認（audition）: pending（2026-11-30・締切本日正午経過。Eggs曲ページに fra「Re:trip」の存在を確認したが、楽曲公開と応募受付は別のため受付済みかの確認のみ。新規応募はしない。出典: Dots msg73/74）
+- HEARTH Studios シンク提出（状態更新）: 提出停止中（2026-11-30再確認でも "Submissions are paused while we review" が継続）
+- PlaylistDock（状態更新 2026-11-30）: Universe Sounds／New Pop & Indie Pop の2件は不採用。夕方に開いている13件を再確認し、適合する未提出先がなく追加提出0件
+
