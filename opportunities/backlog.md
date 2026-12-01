@@ -134,3 +134,12 @@
 - DTM DIGS 掲載（状態更新）: 無料メール掲載（masatomo.to@gmail.com、リンク送付）を確認。対象が電子音楽・DTM中心のためジャンル適合が低く保留
 - 発するFM『CUEGATE』楽曲募集（radio）: 見送り（2026-11-30確認: 楽曲3〜5曲＋ファイル転送サービス経由が条件で、単曲推進では満たさない）
 - 再確認して保留継続: Indie Folk Radio（403）／SONO Music（到達不可）／Tunoji Radio（提出経路未確認）／MySphera（条件未確認）／Fully Open Radio（アカウント作成が本人の手番）／IRLZAY（公式メール未確定）
+
+## 2026-12-01
+- かねこのJAZZ PRESS 掲載依頼（media）: 送信失敗（2026-12-01）。Webフォーム（page_id=8861）へ入力し1回だけ送信したが、サイトが「メッセージの送信に失敗しました」と表示し受付確認なし。料金・権利要求はフォーム上に確認されず。再送信せず、間を置いて次回再試行 https://circle.musictheory.jp/?page_id=9204
+- HEARTH Studios シンク提出（状態更新）: 提出停止中（2026-12-01再確認でも "Submissions are paused while we review" が継続）
+- Eden Underground Radio（状態更新）: 2026-11-30 22:40に返信あり。好評価だったが編成上の理由で今回は見送り、今後の新曲送付は歓迎。対応不要
+- Nehestrat FM（状態更新）: 2026-11-30夜のメール監視で同宛先（nexmoko@gmail.com）へのメールがスパム判定で配信不能になった事実があり、2026-11-30の提出も未到達の可能性が高い。送信完了と到達は分けて扱う
+- Indie Gems 楽曲提出（blog）: presented 2026-12-01（今日の一手・本人送信）。文面は templates/pitches.md (r)。リンクのみ・音源添付なし、約3分 http://indiegems.co.uk/submit-your-music/
+- Eric Alper『360°: The Best Indie Music』プレイリスト提出（playlist/media）: pending（新規候補 2026-12-01・要確認）。本人のSNS投稿で全ジャンル・無料・メール募集を確認したが、公式サイト上の提出条件・権利条件が未確認のため自動送信しない
+- Mudia『きらめき放送局』EDテーマ（状態メモ）: narrow経由は終了、Mudia公式LINE経由のみ2026-12-06 23:59まで。本人判断のまま
