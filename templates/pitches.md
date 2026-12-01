@@ -295,3 +295,39 @@ fra
 - Credits note: Lyrics and music by fra. （レコーディング以降は別の担当者であるため、それ以外の役割は fra に帰属させない）
 
 反応メモ: （アカウント作成・提出後に追記）
+
+---
+
+## (r) Indie Gems 楽曲提出メール（2026-12-01 提示・本人送信）
+
+提出先: submit@indiegems.co.uk（公式提出ページ http://indiegems.co.uk/submit-your-music/ 、無料・ストリーミングリンクのみ・音源添付不可、短いbio＋SNSリンク）
+件名: Music submission: "Re:trip" by fra (Japan) — indie folk/pop
+
+本文:
+Hello,
+
+I would like to submit my song for consideration on Indie Gems.
+
+Artist: fra (Japan)
+Song: "Re:trip"
+Genre: Indie folk / pop, sung in Japanese
+
+Short bio: fra is a Japanese singer-songwriter and world-building creator. Lyrics and music by fra. "Re:trip" is a gentle song about how the same familiar place can look completely different when you visit it with someone special — a small journey inside everyday life.
+
+Listen:
+Spotify: https://open.spotify.com/track/52NcTDvXdY7w0v3vF3bC4G
+Apple Music: https://music.apple.com/jp/album/re-trip-single/1853473263
+YouTube (animated MV): https://youtu.be/lb_twIp3Wc4
+All services: https://big-up.style/miLX0mFB0w
+ISRC: JP92N2551601 / Released via BIG UP!
+
+Socials: Instagram @flowertty4460
+
+Thank you for listening and for supporting independent artists.
+
+Best regards,
+fra
+(forestinfarm@outlook.jp)
+
+注意: 公式提出ページで無料・リンクのみ提出を確認。権利譲渡・独占・ロイヤリティフリーの記載なし。プロモ写真の添付が求められる場合はジャケット画像を添えてよい（音源ファイルは添付しない）。
+反応メモ: （送信・結果後に追記）
