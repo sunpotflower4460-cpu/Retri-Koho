@@ -331,3 +331,21 @@ fra
 
 注意: 公式提出ページで無料・リンクのみ提出を確認。権利譲渡・独占・ロイヤリティフリーの記載なし。プロモ写真の添付が求められる場合はジャケット画像を添えてよい（音源ファイルは添付しない）。
 反応メモ: （送信・結果後に追記）
+
+---
+
+## (s) NexChord Communications シンク提出文案（2026-12-02 提示・本人送信）
+
+提出先: https://www.nexchord.com/for-artists （For Artists ページの Submit 導線から送信）
+公式確認（2026-12-02）: 提出は無料、契約は非独占、所有権はアーティストが保持、掲載前に24時間の承認窓口あり。提出後に担当者から次の手続きの連絡が来るため、契約条件（取り分の率・期間）はサイン前に確認すること。
+
+- Artist name: fra
+- Song title: Re:trip
+- Genre: Indie folk / pop, singer-songwriter (sung in Japanese)
+- Links: Spotify https://open.spotify.com/track/52NcTDvXdY7w0v3vF3bC4G / Apple Music https://music.apple.com/jp/album/re-trip-single/1853473263 / YouTube MV https://youtu.be/lb_twIp3Wc4 / All services https://big-up.style/miLX0mFB0w
+- ISRC: JP92N2551601 / Released via BIG UP!
+- About the song / message欄:
+"Re:trip" is a gentle indie folk/pop song by Japanese singer-songwriter fra, who wrote both the lyrics and the music. It is about returning to the same familiar place with someone special and finding that it looks completely different — a small journey inside everyday life, carried by soft light and natural scenery. The song is released via BIG UP! and streaming worldwide, with an animated music video on YouTube. I control the rights to the song and the recording, and I am happy to approve each placement opportunity before it moves forward.
+- Credits note: Lyrics and music by fra. （レコーディング以降は別の担当者であるため、それ以外の役割は fra に帰属させない）
+
+反応メモ: （送信・結果後に追記）

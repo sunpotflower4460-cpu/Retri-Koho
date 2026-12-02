@@ -143,3 +143,8 @@
 - Indie Gems 楽曲提出（blog）: presented 2026-12-01（今日の一手・本人送信）。文面は templates/pitches.md (r)。リンクのみ・音源添付なし、約3分 http://indiegems.co.uk/submit-your-music/
 - Eric Alper『360°: The Best Indie Music』プレイリスト提出（playlist/media）: pending（新規候補 2026-12-01・要確認）。本人のSNS投稿で全ジャンル・無料・メール募集を確認したが、公式サイト上の提出条件・権利条件が未確認のため自動送信しない
 - Mudia『きらめき放送局』EDテーマ（状態メモ）: narrow経由は終了、Mudia公式LINE経由のみ2026-12-06 23:59まで。本人判断のまま
+
+## 2026-12-02
+- NexChord Communications シンク提出（sync）: presented 2026-12-02（今日の一手・本人送信）。公式確認: 提出無料・非独占・所有権保持・掲載前に24時間の承認窓口・取り分はアーティスト優遇と明記（率は未公表）。提出後に担当者連絡と契約サインが前提のため自動提出せず。文面は templates/pitches.md (s) https://www.nexchord.com/for-artists
+- Alberta Radio 楽曲提出（radio）: pending（新規候補 2026-12-02・送信失敗）。13:00ループで公式の無料メール提出・権利要求なしを確認し送信を試みたが Outlook 401認証エラーで未送信。認証回復後に1回だけ再送
+- HEARTH Studios シンク提出（状態更新）: 提出停止中（2026-12-02再確認でも "Submissions are paused while we review" が継続）
