@@ -349,3 +349,13 @@ fra
 - Credits note: Lyrics and music by fra. （レコーディング以降は別の担当者であるため、それ以外の役割は fra に帰属させない）
 
 反応メモ: （送信・結果後に追記）
+
+---
+
+## (t) Alberta Radio 楽曲提出メール（2026-12-03 送信済み）
+
+提出先: jason@albertaradio.ca（公式 https://www.albertaradio.ca/post/submit-music-daily-artist-features-alberta-radio 、無料提出、件名指定「Artist Submission — [Artist Name]」、MP3 320kbps/WAV＋bio・SNS/配信リンク・クレジット。有料特集と任意$50寄付は別枠で不使用）
+件名: Artist Submission — fra
+添付: 原盤 320kbps MP3（retrip-master.mp3）＋ジャケット画像（retrip-cover-art.jpg）
+本文: Daily Artist Features／Drive at 5／Music Charts への検討依頼。アーティスト fra（日本・群馬）、曲「Re:trip」、ジャンル indie folk/pop（日本語詞）、リリース 2025-11-27・BIG UP! 経由で配信中、作詞・作曲は fra、ISRC JP92N2551601、AI生成は作詞・作曲に不使用と明記。試聴リンク（Spotify／Apple Music／YouTube MV／配信リンク集）と Instagram @flowertty4460、連絡先を記載。無料提出のみで有料特集の問い合わせではない旨を明記。
+反応メモ: 2026-12-03 21:20 JST 送信完了（送信済みフォルダで添付ありを確認）。2026-12-02 の Outlook 401 による未送信分の再送。再送禁止。

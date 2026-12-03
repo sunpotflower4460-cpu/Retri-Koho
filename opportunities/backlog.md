@@ -136,7 +136,7 @@
 - 再確認して保留継続: Indie Folk Radio（403）／SONO Music（到達不可）／Tunoji Radio（提出経路未確認）／MySphera（条件未確認）／Fully Open Radio（アカウント作成が本人の手番）／IRLZAY（公式メール未確定）
 
 ## 2026-12-01
-- かねこのJAZZ PRESS 掲載依頼（media）: 送信失敗（2026-12-01）。Webフォーム（page_id=8861）へ入力し1回だけ送信したが、サイトが「メッセージの送信に失敗しました」と表示し受付確認なし。料金・権利要求はフォーム上に確認されず。再送信せず、間を置いて次回再試行 https://circle.musictheory.jp/?page_id=9204
+- かねこのJAZZ PRESS 掲載依頼（media）: 送信失敗（2026-12-01・2026-12-03 の2回）。Webフォーム（page_id=8861）へ間を置いて再試行したが、サイト側が同じ「メッセージの送信に失敗しました」と表示し受付に至らず。同フォームでの再試行は打ち切り、次は管理者への別手段の問い合わせを検討。料金・権利要求はフォーム上に確認されず https://circle.musictheory.jp/?page_id=9204
 - HEARTH Studios シンク提出（状態更新）: 提出停止中（2026-12-01再確認でも "Submissions are paused while we review" が継続）
 - Eden Underground Radio（状態更新）: 2026-11-30 22:40に返信あり。好評価だったが編成上の理由で今回は見送り、今後の新曲送付は歓迎。対応不要
 - Nehestrat FM（状態更新）: 2026-11-30夜のメール監視で同宛先（nexmoko@gmail.com）へのメールがスパム判定で配信不能になった事実があり、2026-11-30の提出も未到達の可能性が高い。送信完了と到達は分けて扱う
@@ -146,5 +146,7 @@
 
 ## 2026-12-02
 - NexChord Communications シンク提出（sync）: presented 2026-12-02（今日の一手・本人送信）。公式確認: 提出無料・非独占・所有権保持・掲載前に24時間の承認窓口・取り分はアーティスト優遇と明記（率は未公表）。提出後に担当者連絡と契約サインが前提のため自動提出せず。文面は templates/pitches.md (s) https://www.nexchord.com/for-artists
-- Alberta Radio 楽曲提出（radio）: pending（新規候補 2026-12-02・送信失敗）。13:00ループで公式の無料メール提出・権利要求なしを確認し送信を試みたが Outlook 401認証エラーで未送信。認証回復後に1回だけ再送
+- Alberta Radio 楽曲提出（radio）: submitted 2026-12-03。公式で無料メール提出・権利要求なしを再確認し、原盤320kbps MP3＋ジャケット添付で jason@albertaradio.ca へ送信完了（21:20 JST、送信済みで確認）。2026-12-02 の401未送信分の再送。再送禁止
 - HEARTH Studios シンク提出（状態更新）: 提出停止中（2026-12-02再確認でも "Submissions are paused while we review" が継続）
+
+- Somewhere Soul 楽曲提出（blog）: pending（新規候補 2026-12-03・保留: 公式サイトに楽曲提出の公式案内なし）。公式サイトは About／Shop／Contact のみで提出専用ページ・条件の記載なし。一般連絡先のみ確認できたが、公式条件が確認できるまで提出しない https://www.somewheresoul.com/
