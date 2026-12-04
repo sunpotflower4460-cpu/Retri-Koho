@@ -150,3 +150,13 @@
 - HEARTH Studios シンク提出（状態更新）: 提出停止中（2026-12-02再確認でも "Submissions are paused while we review" が継続）
 
 - Somewhere Soul 楽曲提出（blog）: pending（新規候補 2026-12-03・保留: 公式サイトに楽曲提出の公式案内なし）。公式サイトは About／Shop／Contact のみで提出専用ページ・条件の記載なし。一般連絡先のみ確認できたが、公式条件が確認できるまで提出しない https://www.somewheresoul.com/
+
+## 2026-12-04
+- Monday Music 2026 インディー特集 楽曲提出（blog/playlist）: submitted 2026-12-04（13:00ループ）。無料・権利要求なしを確認しフォームで1回送信、確認文言あり。締切2026-12-20、公開2026-12-28予定。再送禁止 https://theplainandsimpleguy.com/2026/12/03/monday-music-indie-takeover-2026-submissions/
+- Clarity Indie 50 楽曲提出（playlist/editorial）: submitted 2026-12-04（夕方デイリー、新規発見）。公式フォームで無料・限定許可のみを確認しSpotifyリンクで提出、確認文言あり。再送禁止 https://www.claritymusicmarketing.com/playlists
+- FnF.FM 楽曲提出（radio）: 見送り（2026-12-04確認: non-paid promotional airplay への同意＋複製・編集許諾が提出条件のため停止条件に該当）
+- Alberta Radio（状態更新）: 2026-12-04に受領・キュレーション済みの返信あり（Drive at 5 / Tune of The Day、追加手続きなし）
+- Indie Gems（状態更新）: 再送分も配信不能で未達（2026-12-03通知）。再送するか見送るかは本人の判断待ち
+- Expand Your Playlist 楽曲提出（playlist/blog）: pending（新規候補 2026-12-04・要確認: 提出はメール/SNS経由、権利条件の公式明記なし） https://expandyourplaylist.com/
+- HEARTH Studios（状態更新）: 提出停止が継続（2026-12-04再確認）
+- Fully Open Radio（状態更新）: 無料アカウント作成が前提で本人のパスワード設定待ち、保留継続（2026-12-04再確認）

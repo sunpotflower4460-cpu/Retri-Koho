@@ -359,3 +359,18 @@ fra
 添付: 原盤 320kbps MP3（retrip-master.mp3）＋ジャケット画像（retrip-cover-art.jpg）
 本文: Daily Artist Features／Drive at 5／Music Charts への検討依頼。アーティスト fra（日本・群馬）、曲「Re:trip」、ジャンル indie folk/pop（日本語詞）、リリース 2025-11-27・BIG UP! 経由で配信中、作詞・作曲は fra、ISRC JP92N2551601、AI生成は作詞・作曲に不使用と明記。試聴リンク（Spotify／Apple Music／YouTube MV／配信リンク集）と Instagram @flowertty4460、連絡先を記載。無料提出のみで有料特集の問い合わせではない旨を明記。
 反応メモ: 2026-12-03 21:20 JST 送信完了（送信済みフォルダで添付ありを確認）。2026-12-02 の Outlook 401 による未送信分の再送。再送禁止。
+
+---
+
+## (u) Clarity Indie 50 提出文（2026-12-04 送信済み）
+
+提出先: https://www.claritymusicmarketing.com/clarity-indie-50-editions#submit （Clarity Indie 50、季節ごとの特集＋プレイリスト）
+公式確認（2026-12-04）: 無料、アカウント作成なし、フォロー/保存/ニュースレター強制なし（メーリングリスト欄は任意で未登録）、規約は審査と選出時のプレイリスト/特集のための限定許可のみ。権利譲渡・ロイヤリティフリー・独占なし。音声アップロード不要、写真は任意で未添付。
+
+- Artist name: fra
+- Contact name: Yoshirou Ueki / Email: forestinfarm@outlook.jp
+- Song Submission Link: Spotify https://open.spotify.com/track/52NcTDvXdY7w0v3vF3bC4G
+- Release Date: Nov 27, 2025 / Genre: Indie Pop
+- Share Your Story: "Re:trip" の紹介文（作詞・作曲のみ Yoshirou Ueki による旨、同じ場所でも一緒に来る人によって違って見えるという曲の核、ISRC JP92N2551601、Apple Music / YouTube / 配信リンク集を記載。録音・制作の役割は帰属させていない）
+
+反応メモ: 2026-12-04 提出完了。確認文言「Thanks for submitting your music! You'll receive an email confirmation shortly.」、確認ページ https://www.claritymusicmarketing.com/clarity-indie-50-submitted 。再送禁止。
