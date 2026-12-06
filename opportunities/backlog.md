@@ -160,3 +160,19 @@
 - Expand Your Playlist 楽曲提出（playlist/blog）: pending（新規候補 2026-12-04・要確認: 提出はメール/SNS経由、権利条件の公式明記なし） https://expandyourplaylist.com/
 - HEARTH Studios（状態更新）: 提出停止が継続（2026-12-04再確認）
 - Fully Open Radio（状態更新）: 無料アカウント作成が前提で本人のパスワード設定待ち、保留継続（2026-12-04再確認）
+
+## 2026-12-05
+- Lord Reverb プレイリスト提出（playlist）: pending（新規候補 2026-12-05・保留: 無料アカウント作成に本人のパスワード設定が必要）。公式で無料・人間が試聴・掲載枠は購入不可を確認。対象は New Artists Under 10K / Unsigned Artists You Need to Hear / New Indie Music 等 https://lordreverb.com/playlists/
+- HEARTH Studios（状態更新）: 提出停止が継続（2026-12-05再確認）
+- Mudia『きらめき放送局』EDテーマ（状態メモ）: Mudia公式LINE経由のみ2026-12-06 23:59まで。本人判断のまま
+
+## 2026-12-06
+- Plastic Magazine 楽曲提出（blog）: pending（新規候補 2026-12-06・保留: 公式提出経路は SubmitHub／Musosoup／Droptrack のみで直接の無料フォーム・メール提出なし。SubmitHubは本人のパスワード設定待ち） https://plasticmag.co.uk/submissions/
+- Ratings Game Music (RGM) 楽曲提出（blog）: pending（新規候補 2026-12-06・保留: 公式フォームはあるが掲載中心は hip-hop／R&B／pop のアルバムレビューで適合が低く、費用・権利条件の公式明記も未確認） https://ratingsgamemusic.com/submit-your-album/
+- Red Devil Radio（状態更新）: 承認・ライブラリ掲載済み（2026-12-06に同局から承認・追加・公開の連絡あり。本人が個別判断で提出した一回限りの例外の結果。対応不要・再送禁止）
+- Expand Your Playlist（状態更新）: 年末プレイリスト企画が進行中だが、提出条件・権利条件の公式明記は依然確認できず保留継続（2026-12-06再確認）
+- HEARTH Studios（状態更新）: 提出停止が継続（2026-12-06再確認）
+- SONO Music（状態更新）: 公式サイト到達不可が継続（2026-12-06再確認）
+- Musosoup 楽曲提出（キュレーターオファー型プラットフォーム）: pending（新規候補 2026-12-06・保留: アカウント作成に本人のパスワード設定が必要）。公式ブログで確認: 提出はいつでも無料、2026年12月中は通常£42のキャンペーン料が無料、支払いは自分が受けたキュレーターオファー分のみ（受けなければ支払いなし）。全リリースを事前審査。権利譲渡・ロイヤリティフリーの公式明記は確認範囲でなし https://musosoup.com/blog/free-campaigns-december-2026
+- U-ROCK アーティスト登録・楽曲提出（radio/network）: pending（新規候補 2026-12-06・保留: Artist Portal のアカウント作成が必要）。公式で参加無料・提出無料・アーティストページ作成可・選出時はプレイリスト掲載、掲載・放送・収益の保証なしと確認。権利条件の詳細は登録時に確認する https://urock.today/s/original-bands-wanted-what-urock-offers-artists
+- Mudia『きらめき放送局』EDテーマ（状態メモ）: Mudia公式LINE経由のみ本日2026-12-06 23:59締切。本人判断のまま

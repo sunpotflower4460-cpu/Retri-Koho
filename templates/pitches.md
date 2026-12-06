@@ -374,3 +374,16 @@ fra
 - Share Your Story: "Re:trip" の紹介文（作詞・作曲のみ Yoshirou Ueki による旨、同じ場所でも一緒に来る人によって違って見えるという曲の核、ISRC JP92N2551601、Apple Music / YouTube / 配信リンク集を記載。録音・制作の役割は帰属させていない）
 
 反応メモ: 2026-12-04 提出完了。確認文言「Thanks for submitting your music! You'll receive an email confirmation shortly.」、確認ページ https://www.claritymusicmarketing.com/clarity-indie-50-submitted 。再送禁止。
+
+## (u) Musosoup 提出文（2026-12-06 準備・未提出）
+提出先: https://musosoup.com/blog/free-campaigns-december-2026 （提出導線は app.musosoup.com の Submit your release）
+公式確認（2026-12-06）: 提出はいつでも無料。2026年12月中は通常£42のキャンペーン料が無料。支払いは自分が受けたキュレーターオファー分のみで、受けなければ支払いなし。全リリースを事前審査。提出にはアカウント作成（パスワード設定）が必要なため、本人がパスワードを設定した後に使う文面。
+
+- Artist name: fra
+- Track: Re:trip
+- Link: Spotify https://open.spotify.com/track/52NcTDvXdY7w0v3vF3bC4G / YouTube https://youtu.be/lb_twIp3Wc4 / Streaming links https://big-up.style/miLX0mFB0w
+- ISRC: JP92N2551601
+- About the track: "Re:trip" is a gentle indie-pop song written (lyrics and music) by Japanese singer-songwriter fra (Yoshirou Ueki). It is about how the same place can look completely different when you visit it with someone special — a small journey inside everyday life. An animated music video is on YouTube, and the song is streaming on Apple Music, Spotify and other services.
+- Contact: forestinfarm@outlook.jp / Instagram: @flowertty4460
+
+反応メモ: （提出後に追記）
