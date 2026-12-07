@@ -176,3 +176,10 @@
 - Musosoup 楽曲提出（キュレーターオファー型プラットフォーム）: pending（新規候補 2026-12-06・保留: アカウント作成に本人のパスワード設定が必要）。公式ブログで確認: 提出はいつでも無料、2026年12月中は通常£42のキャンペーン料が無料、支払いは自分が受けたキュレーターオファー分のみ（受けなければ支払いなし）。全リリースを事前審査。権利譲渡・ロイヤリティフリーの公式明記は確認範囲でなし https://musosoup.com/blog/free-campaigns-december-2026
 - U-ROCK アーティスト登録・楽曲提出（radio/network）: pending（新規候補 2026-12-06・保留: Artist Portal のアカウント作成が必要）。公式で参加無料・提出無料・アーティストページ作成可・選出時はプレイリスト掲載、掲載・放送・収益の保証なしと確認。権利条件の詳細は登録時に確認する https://urock.today/s/original-bands-wanted-what-urock-offers-artists
 - Mudia『きらめき放送局』EDテーマ（状態メモ）: Mudia公式LINE経由のみ本日2026-12-06 23:59締切。本人判断のまま
+
+- PlaylistPartner 追加提出（2026-12-07）: 提出完了（無料・確認文言あり）。Indie Vibe(s)（46,574、Helius）／Vibrant Indie Waves（2,054、Irina Mazur）／Indie Alt Pop（17,388、omglookitsRaph）。2026-11-17提出の3件とは別。残り枠7/10。再送禁止 https://playlistpartner.com/
+- SubmitLink 追加提出（2026-12-07）: 提出完了（無料枠2件、Total $0.00）。Ethnic Indie Vibes 2026 - Dreamy Oasis Vibes - Alt Pop Rock - Singer Songwriter - Cozy Rock - Folk（10,313）／Feel Good Indie Pop（23,063）。提出ID 6a5e6964-74f0-40d9-a3e1-a0d401b2579a、状態 Active・残り7日。再送禁止 https://app.submitlink.io/submission/6a5e6964-74f0-40d9-a3e1-a0d401b2579a
+- PlaylistDock（状態更新 2026-12-07）: 現行 Terms（バージョン 2026-11-28）第5.3条にカバー画像への非独占・ロイヤリティフリー利用権の付与を確認。今後の追加提出は同条項がある限り見送り。
+- Mudia『きらめき放送局』EDテーマ（終了 2026-12-07）: 締切までにMudia公式LINE登録がなく応募終了。再提示しない。
+- Stereo Stickman 楽曲提出（blog）: pending（新規候補 2026-12-07・保留: 編集記事は有料フォームが中心で、無料の提出条件を公式で確認できず） https://stereostickman.com/contact/
+- Fame Magazine 楽曲提出（blog）: pending（新規候補 2026-12-07・保留: 公式の提出条件・料金が未確認） https://onecrewrecords.de/en/blog/these-music-blogs-are-looking-forward-to-your-music-2026
