@@ -183,3 +183,13 @@
 - Mudia『きらめき放送局』EDテーマ（終了 2026-12-07）: 締切までにMudia公式LINE登録がなく応募終了。再提示しない。
 - Stereo Stickman 楽曲提出（blog）: pending（新規候補 2026-12-07・保留: 編集記事は有料フォームが中心で、無料の提出条件を公式で確認できず） https://stereostickman.com/contact/
 - Fame Magazine 楽曲提出（blog）: pending（新規候補 2026-12-07・保留: 公式の提出条件・料金が未確認） https://onecrewrecords.de/en/blog/these-music-blogs-are-looking-forward-to-your-music-2026
+
+## 2026-12-08
+- PlaylistPartner 追加提出（2026-12-08 日中）: 提出完了（無料・確認文言あり）。Slow Indie Folk and Folky Singer Songwriters（945、The Slow Music Movement）／Indie Flow（37,877、Gobi Desert Collective）／Coffee Shop Acoustic（10,052、Native Nest）。再送禁止 https://playlistpartner.com/
+- PlaylistPartner 追加提出（2026-12-08 夕方）: 提出完了（無料・確認文言あり）。Wandering Melodies（13,211、Mbti Music）／Calm Your Soul ✨ / Indie Folk Mix（13,668、Mr. Foxx Frequency）／Melodies from the Heart（583、Oh BaeBee）。本日合計6件、残り枠4/10。再送禁止 https://playlistpartner.com/
+- SoundNex「SoundNex | #J-POP & #K-POP」プレイリスト提出（playlist）: submitted 2026-12-08（新規発見）。2026-12-04開始のJ-POP/K-POPプレイリスト。公式で無料・会員不要・提出者側のフォロー／保存Gateなし・権利譲渡／独占／ロイヤリティフリーなしを確認（同意文は SoundNex 側が fra の Spotify プロフィールをフォローする許可のみ）。Spotifyリンクで提出、確認文言あり。再送禁止 https://web1.cc/submit
+- My Lonely Soul Music プレイリスト提出（playlist）: submitted 2026-12-08（新規発見）。公式で無料・サインアップ不要・ニュースレターなし・権利要求なしを確認。分類 Folk / Country / Acustica で提出、確認文言あり（掲載時はメール通知）。再送禁止 https://www.mylonelysoulmusic.com/spotify-playlists/
+- SubmitLink（状態更新 2026-12-08）: 無料枠は1日1キャンペーンで日中は新規作成不可。夕方再確認では次回候補 Indie for the Overthinkers／Brand New Alternative がいずれも Premium（$4／$2）表示で合計$0.00にならず未提出（支払いなし）。無料表示のときに再評価する
+- HEARTH Studios（状態更新）: 提出停止が継続（2026-12-08再確認）
+- Stereo Stickman（状態更新）: 公式Contactは有料サービス選択が前提で、無料編集提出の条件は確認できず保留継続（2026-12-08再確認）
+- Fame Magazine（状態更新）: 公式提出ページ・無料条件を確認できず保留継続（2026-12-08再確認）
