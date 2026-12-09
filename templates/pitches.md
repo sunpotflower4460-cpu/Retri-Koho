@@ -387,3 +387,27 @@ fra
 - Contact: forestinfarm@outlook.jp / Instagram: @flowertty4460
 
 反応メモ: （提出後に追記）
+
+---
+
+## (v) Artist Empowerment Agency シンク申請（2026-12-09 準備・未提出、今日の一手）
+
+提出先: https://schizophrenicfreak.dev/sync/artists/ （Apply フォーム）
+公式確認（2026-12-09）: 手数料・提出料・掲載料なし。シンク料とロイヤルティは100%アーティスト。非独占（他のエージェント／ライブラリ併用可）。所有権は保持し、離脱は30日通知。ファイルは事前に不要（ライセンス成立時にその曲のWAVとインストのみ請求）。申請は合意ではなく、採択後に双方が署名して初めて representation が始まる。サイト側は署名前に自身の弁護士レビューを推奨と明記。
+
+フォーム入力内容:
+- Artist or project name: fra
+- Your legal name: （本人が自分の法定氏名を入力）
+- Email: forestinfarm@outlook.jp
+- City and country: Japan
+- Where I can hear you: https://open.spotify.com/track/52NcTDvXdY7w0v3vF3bC4G / https://music.apple.com/jp/album/re-trip-single/1853473263 / https://youtu.be/lb_twIp3Wc4
+- Import your catalogue: Apple Music リンク https://music.apple.com/jp/album/re-trip-single/1853473263 （Re:trip 以外の曲が取り込まれた場合は対象外としてチェックを外す）
+- Anything else to pitch: "Re:trip" — a gentle indie folk/pop song in Japanese. Lyrics and music by fra. ISRC JP92N2551601, released via BIG UP!
+- Do you own or control the recordings and the songs?: Yes （本人の権利確認 2026-11-17 に基づく）
+- Samples: None
+- Performing rights organisation: （本人が自分の登録状況どおりに入力。未登録ならその旨）
+- Exclusive sync deal anywhere else?: No
+- Uses you never want: （特になければ空欄）
+- 確認チェック: 「I understand this is an application, not an agreement.」に同意して送信
+
+反応メモ: （申請・結果後に追記）
