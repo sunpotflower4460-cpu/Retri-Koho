@@ -193,3 +193,20 @@
 - HEARTH Studios（状態更新）: 提出停止が継続（2026-12-08再確認）
 - Stereo Stickman（状態更新）: 公式Contactは有料サービス選択が前提で、無料編集提出の条件は確認できず保留継続（2026-12-08再確認）
 - Fame Magazine（状態更新）: 公式提出ページ・無料条件を確認できず保留継続（2026-12-08再確認）
+
+## 2026-12-09
+- PlaylistPartner 追加提出（2026-12-09）: 提出完了（無料・確認文言あり、本日枠10/10使用）。An INDIE FOLK Morning（9,976、Blue Skin Music）／Road Trip Essentials/relax/focus（5,132、Sonic Seeker）／mysoundMusic mix of genres（5,295、mysoundMusic）／Para pegarte a la ventana del camión imaginando que tu vida es el video（5,335、memelistasmx）／Slow Folk（1,365、The Slow Music Movement）／POPFOLK / CFM Records（1,024、CFM Records）／UNXIGNED Finest of: Slow Folk（333、UNXIGNED）／Today's Singer-Songwriters（15,755、Dewey）／Fresh Finds Folk（442、Better Fresh finds）／Stress Free Mornings [Indie, Folk, Alt-R&B]（7,973、Bastian Kladny）。再送禁止 https://playlistpartner.com/
+- AVO Magazine 楽曲提出（blog/magazine）: submitted 2026-12-09（日中の追加スイープ）。press@avo-magazine.com へ本文ありで送信。公式で料金・権利譲渡等の記載なしを確認。再送禁止 https://avo-magazine.com/en/submissions/
+- Dandelion Radio 楽曲提出（radio）: submitted 2026-12-09（追加スイープ）。station@dandelionradio.com へリンク提出（初回本文なし送信の後、謝罪文＋全文フォローアップ済み）。同日に自動返信あり: DJ宛直接の提出を推奨（候補DJの連絡先は未判明、局宛提出を据え置き）。再送禁止 https://www.dandelionradio.com/contact.htm
+- Birch Street Radio 楽曲提出（radio）: submitted 2026-12-09（追加スイープ）。birchstreetradio@gmail.com へリンク提出（同上フォローアップ済み）。公式で無料・権利を持つ曲のみ提出可を確認。再送禁止 https://www.birchstreetradio.com/p/submitting-music-for-airplay-on-birch.html
+- Various Small Flames 楽曲提出（blog）: submitted 2026-12-09（追加スイープ）。varioussmallflames@hotmail.com へ件名「VSF SUBMISSION」で提出（同上フォローアップ済み）。再送禁止 https://varioussmallflames.co.uk/contact/
+- Brum Radio 楽曲提出（radio）: submitted 2026-12-09（追加スイープ）。公式フォームに原盤MP3をアップロードし完了画面で受付確認。再送禁止 https://brumradio.com/submissions/
+- INDIENOXZINE 楽曲提出: 見送り（2026-12-09確認: 有料パッケージ$6〜$20・PayPal必須のため停止条件に該当）
+- Radio Mirror Park 楽曲提出（radio）: submitted 2026-12-09（夕方デイリー、新規発見）。公式で100%無料・リンクのみ・人間が全件試聴・権利条件の記載なしを確認。フォーム送信がサイト側エラーのため、同ページ案内の代替メール contact@radiomirrorpark.com へメール提出完了。再送禁止 https://mirror-park-radio.vercel.app/tremplin
+- SubmitLink TheSoul Playlists（状態更新 2026-12-09）: Total $0.00 を確認しサインインも成功したが、注文時に「Curator has invalid pricing configuration」のサイト側エラーが再現し未提出（請求なし）。キュレーター側の設定が直るまで再試行しない https://www.submitlink.io/c/thesoulplaylists
+- Artist Empowerment Agency シンク提出（sync）: presented 2026-12-09（今日の一手・本人申請）。公式確認: 手数料・提出料なし、シンク料とロイヤルティは100%アーティスト、非独占、所有権保持、30日通知で離脱可、ファイル事前不要。申請に法定氏名・PRO等の入力が要り、採択後は双方署名の契約が前提のため自動提出せず。入力内容は templates/pitches.md (v) https://schizophrenicfreak.dev/sync/artists/
+- Fresh On The Net 楽曲提出: pending（2026-12-09・本人の一手: SoundCloud公開トラック＋認可連携が必須） https://freshonthenet.co.uk/submithelp/
+- Crucial Music シンク提出: pending（2026-12-09・本人判断: PRO登録必須・3年自動更新・利用ごとの事前承認権なし） https://www.crucialmusic.com/page/artist_faq
+- Kallitone アーティスト登録: pending（2026-12-09・保留: アカウント作成が先）
+- Folk Alley 楽曲提出: pending（2026-12-09・保留: WAVの第三者ホスト必須）
+- HEARTH Studios（状態更新）: 提出停止が継続（2026-12-09再確認）
