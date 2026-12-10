@@ -210,3 +210,9 @@
 - Kallitone アーティスト登録: pending（2026-12-09・保留: アカウント作成が先）
 - Folk Alley 楽曲提出: pending（2026-12-09・保留: WAVの第三者ホスト必須）
 - HEARTH Studios（状態更新）: 提出停止が継続（2026-12-09再確認）
+
+## 2026-12-10
+- PlaylistPartner 追加提出（2026-12-10）: 提出完了（無料・確認文言あり）。前日夕方の提出で楽曲ごとの24時間枠（10件）を使い切っていたため、リセット（19:16頃）後に提出。Serendipity（23,049、Moodplaylisting）／Road Trip Music（23,256、Dewey）。再送禁止 https://playlistpartner.com/
+- SubmitLink TrickyDucky Music 提出（playlist）: submitted 2026-12-10（新規キュレーター）。無料、提出ID d99eecbb-8bd5-46d6-91eb-231d6923061c、状態 Active・残り7日、支払いなし。再送禁止 https://www.submitlink.io/c/trickyduckymusic
+- rBeatz 楽曲提出（radio）: pending（新規候補 2026-12-10・保留: 署名が必要で、権利条件の公式明記が提出ページでは確認できず） https://rbeatz.com/music-submission/
+- HEARTH Studios（状態更新）: 提出停止が継続（2026-12-10再確認）
