@@ -216,3 +216,10 @@
 - SubmitLink TrickyDucky Music 提出（playlist）: submitted 2026-12-10（新規キュレーター）。無料、提出ID d99eecbb-8bd5-46d6-91eb-231d6923061c、状態 Active・残り7日、支払いなし。再送禁止 https://www.submitlink.io/c/trickyduckymusic
 - rBeatz 楽曲提出（radio）: pending（新規候補 2026-12-10・保留: 署名が必要で、権利条件の公式明記が提出ページでは確認できず） https://rbeatz.com/music-submission/
 - HEARTH Studios（状態更新）: 提出停止が継続（2026-12-10再確認）
+
+## 2026-12-11
+- PlaylistPartner 追加提出（2026-12-11）: 提出完了（無料・確認文言あり、本日枠10/10到達）。Lisa Akuah's 'What's in my ears' - Indie Folk & other underground tunes（4,149、Lisa Akuah）／Folk Flow（22,192、Alpas Records）／Indie Folk Chill（1,211、The Stand）／Fresh Finds Indie（1,696、Better Fresh finds）／Indie-Go-Folk（870、Octopus Music）／Folk Internacional 2024 | Folk 2024（217、Guia Records Music）／Singer Songwriter（197、Life on holiday）／Indie Folk（138、Curator_CITAURUS）。再送禁止 https://playlistpartner.com/
+- Monday Music Indie Takeover 2026 楽曲提出（blog特集）: presented 2026-12-11（今日の一手・本人判断）。公式確認: 無料、締切2026-12-20、12月28日公開の年末特集、以前紹介された曲の再提出も歓迎。ただし必須確認「I confirm that no AI was used to write, perform, produce, mix or master the music I'm submitting.」があり、作詞・作曲は本人だがレコーディング以降は別担当のため Muse は表明できず未提出。本人が全段階のAI不使用を確認できれば送信可。文面は templates/pitches.md (w) https://theplainandsimpleguy.com/2026/12/03/monday-music-indie-takeover-2026-submissions/
+- Indie Music Network（Spinlog MAG／40MAG／INDIEINDEX）楽曲提出: pending（新規候補 2026-12-11・保留: 無料提出だが「チャンネルをフォローすること」が求められ、本人のアカウント変更を伴うため実施前に本人へ提示） https://www.indieindex.de/network
+- SubmitLink（状態更新 2026-12-11）: 提出種別を Free に切り替える操作がサイト側で開かず Premium 表示のまま。候補 Chill Indie Folk（6,651）は $3.00 表示のため支払わず中止（支払いなし・未提出）。Free 切替ができる状態で後日再評価する
+- HEARTH Studios（状態更新）: 提出停止が継続（2026-12-11再確認）
