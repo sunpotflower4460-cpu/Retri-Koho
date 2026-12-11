@@ -411,3 +411,10 @@ fra
 - 確認チェック: 「I understand this is an application, not an agreement.」に同意して送信
 
 反応メモ: （申請・結果後に追記）
+
+
+## (w) Monday Music Indie Takeover 2026 提出文（2026-12-11 準備・未送信）
+- 提出先: https://theplainandsimpleguy.com/2026/12/03/monday-music-indie-takeover-2026-submissions/ （締切 2026-12-20、12月28日公開の年末特集）
+- Artist: fra / Song: Re:trip / Spotify: https://open.spotify.com/track/52NcTDvXdY7w0v3vF3bC4G / Email: forestinfarm@outlook.jp
+- Blurb: "Re:trip is an original song written and composed by fra, a singer-songwriter from Japan. A gentle indie pop/folk song about returning to a familiar place and seeing it differently with someone important. Released via BIG UP! and streaming everywhere."
+- 注意: フォーム必須確認「I confirm that no AI was used to write, perform, produce, mix or master the music I'm submitting.」への表明が前提。レコーディング以降は別担当のため、本人確認が取れるまで送信しない。
