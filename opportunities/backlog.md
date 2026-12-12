@@ -223,3 +223,10 @@
 - Indie Music Network（Spinlog MAG／40MAG／INDIEINDEX）楽曲提出: pending（新規候補 2026-12-11・保留: 無料提出だが「チャンネルをフォローすること」が求められ、本人のアカウント変更を伴うため実施前に本人へ提示） https://www.indieindex.de/network
 - SubmitLink（状態更新 2026-12-11）: 提出種別を Free に切り替える操作がサイト側で開かず Premium 表示のまま。候補 Chill Indie Folk（6,651）は $3.00 表示のため支払わず中止（支払いなし・未提出）。Free 切替ができる状態で後日再評価する
 - HEARTH Studios（状態更新）: 提出停止が継続（2026-12-11再確認）
+
+- PlaylistPartner 追加提出（2026-12-12 19:12・無料・確認文言あり）: a walk in the forest（34,859、LazyFrenzy）／Indie Roadtrip（30,126、Supreme Playlists）／Indie Folk Finds（20,560、Marble Collective）／floating gently（16,635、FLEX Magazine）／mysoundMusic indie playlist（8,818、mysoundMusic）。本日合計7件（13:00ループ2件＋デイリー5件）。再送禁止 https://playlistpartner.com/
+- Worldwide Outlet Radio 楽曲提出（radio）: submitted 2026-12-12。公式確認: 提出無料、全ジャンル・全言語歓迎、MP3 128〜192kbps、14日以内に審査し結果を通知、権利保持・放送許可のみ。192kbps原盤MP3＋ジャケットで提出完了、確認文言「Submission received!」支払いなし。再送禁止 https://worldwideoutletradio.com/
+- Monday Music Indie Takeover 2026（状態更新）: submitted 2026-12-11（本人が再提出。年末特集は2026-12-28公開予定。再送しない）
+- Fully Open Music / Fully Open Radio アーティスト登録: presented 2026-12-12（今日の一手・本人のアカウント作成）。公式確認: 無料アカウント（無料枠200トラック等）、アップロードで24/7ラジオ選考対象、提出料なし https://fullyopenmusic.com/
+- LabelRadar デモ提出: 見送り（2026-12-12確認: 電子音楽レーベル向けデモ基盤で、既発曲の広報には不適合）
+- HEARTH Studios（状態更新）: 提出停止が継続（2026-12-12再確認）
