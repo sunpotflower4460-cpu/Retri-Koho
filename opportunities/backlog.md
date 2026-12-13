@@ -230,3 +230,7 @@
 - Fully Open Music / Fully Open Radio アーティスト登録: presented 2026-12-12（今日の一手・本人のアカウント作成）。公式確認: 無料アカウント（無料枠200トラック等）、アップロードで24/7ラジオ選考対象、提出料なし https://fullyopenmusic.com/
 - LabelRadar デモ提出: 見送り（2026-12-12確認: 電子音楽レーベル向けデモ基盤で、既発曲の広報には不適合）
 - HEARTH Studios（状態更新）: 提出停止が継続（2026-12-12再確認）
+- PlaylistPartner 追加提出（2026-12-13）: 提出完了（無料・確認文言あり、開始時残り枠5/10）。sweet songs & soft whispers（6,813、impulse）／Inspiring Indie Folk Music（1,785、RDH）／Radio Indie Folk（754、Piribichi Sant）。再送禁止 https://playlistpartner.com/
+- SubmitLink twostorymelody 提出（playlist）: submitted 2026-12-13（新規キュレーター）。無料（Free Direct・Spend $0）、提出ID 5f85852b-4762-4389-bc84-bedfeaef9aa9、状態 Active・残り7日、対象5プレイリスト（Indie Christian 951／Two Story Friday 485／Rainy Fall Folk 377／Two Story Melody's Favorite Songs of 2020 141／Chill singer-songwriter stuff 15）。支払いなし。再送禁止 https://www.submitlink.io/c/twostorymelody
+- My Lonely Soul Music（状態確認 2026-12-13）: 2026-12-08 提出済み分について、サイト側が「受付済み・プレイリスト掲載待ちまたは更新中」と表示。新規の重複送信は成立していない。再送しない https://www.mylonelysoulmusic.com/spotify-playlists/
+- HEARTH Studios シンク提出（sync）: 提出停止が継続（2026-12-13再確認、「Submissions are paused while we review」）。再開したら再評価 https://buildyourhearth.studio/music-artists.html
