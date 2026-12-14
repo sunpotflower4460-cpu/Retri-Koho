@@ -418,3 +418,39 @@ fra
 - Artist: fra / Song: Re:trip / Spotify: https://open.spotify.com/track/52NcTDvXdY7w0v3vF3bC4G / Email: forestinfarm@outlook.jp
 - Blurb: "Re:trip is an original song written and composed by fra, a singer-songwriter from Japan. A gentle indie pop/folk song about returning to a familiar place and seeing it differently with someone important. Released via BIG UP! and streaming everywhere."
 - 注意: フォーム必須確認「I confirm that no AI was used to write, perform, produce, mix or master the music I'm submitting.」への表明が前提。レコーディング以降は別担当のため、本人確認が取れるまで送信しない。
+
+
+---
+
+## (x) Indie Music Bus 提出フォーム入力内容（2026-12-14 入力済み・未送信、Turnstile未通過）
+
+提出先: https://indiemusicbus.com/submit/
+公式確認（2026-12-14）: 無料・アカウント作成なし（Submission Policy明記）・権利移転/ロイヤリティフリーの記載なし・30日に1回まで・提出は非公開の審査用のみ。レビュー対象ジャンルに Folk / Pop / Singer-Songwriter を含む。
+
+フォーム入力内容:
+- Your name: fra
+- Your email: forestinfarm@outlook.jp
+- Artist name: fra
+- Artist location: Japan
+- Genre or sound: Indie folk / Indie pop / Singer-songwriter
+- How did you hear about Indie Music Bus?: Search engine
+- 興味のある項目: Artist feature / Playlist consideration / Song Story / Music review
+- Music link 1: https://open.spotify.com/track/52NcTDvXdY7w0v3vF3bC4G
+- Music link 2: https://youtu.be/lb_twIp3Wc4
+- AI関与: No AI was involved
+- Artist biography: "fra is a singer-songwriter from Japan. 'Re:trip' — with lyrics and music by fra — is a gentle indie folk/pop song about returning to a familiar place and seeing it differently with someone important. Released via BIG UP! and now streaming on Spotify, Apple Music and other services. An animated music video is available on YouTube."
+- 権限確認チェック: アーティスト本人が権利を保有（2026-11-17 本人確認）
+
+反応メモ: 2026-12-14に2回入力したが、いずれも Cloudflare Turnstile が自動環境で通過せず未送信。入力内容はフォーム側に保持。本人がブラウザでTurnstileを通して送信すれば完了。
+
+---
+
+## (y) Thursday Groove（FMじょうえつ）楽曲紹介の問い合わせメール（2026-12-14 送信済み）
+
+送信先: kurenai52@icloud.com（FMじょうえつ「Thursday Groove」）
+公式確認（2026-12-14）: 公式ブログ（2026-12-12更新）で新譜・オリジナル楽曲の紹介を歓迎、ジャンル不問・国内外歓迎、音源の送付方法は事前問い合わせ、放送保証なし、権利を保有/許諾できる曲のみ。
+
+件名: 楽曲紹介のお願い：fra「Re:trip」（FMじょうえつ Thursday Groove 御中）
+本文: アーティスト名 fra／楽曲名 Re:trip（シングル）／リリース日 2025年11月27日（BIG UP! より配信中）／作詞・作曲 fra／ジャンル インディーフォーク・ポップ／試聴リンク（Spotify・Apple Music・YouTube MV）を記載し、曲の紹介文（「同じ場所に来ても、あなたと来ると違って見える」—見慣れた景色が大切な人と一緒だと違って見える瞬間を歌った曲）とともに、送付形式と宛先の教示を依頼。音源は添付していない。
+
+反応メモ: 2026-12-14 21:22 JST 送信完了（送信済みフォルダで確認）。送付形式の返信待ち。再送禁止。
