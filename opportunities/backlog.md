@@ -234,3 +234,10 @@
 - SubmitLink twostorymelody 提出（playlist）: submitted 2026-12-13（新規キュレーター）。無料（Free Direct・Spend $0）、提出ID 5f85852b-4762-4389-bc84-bedfeaef9aa9、状態 Active・残り7日、対象5プレイリスト（Indie Christian 951／Two Story Friday 485／Rainy Fall Folk 377／Two Story Melody's Favorite Songs of 2020 141／Chill singer-songwriter stuff 15）。支払いなし。再送禁止 https://www.submitlink.io/c/twostorymelody
 - My Lonely Soul Music（状態確認 2026-12-13）: 2026-12-08 提出済み分について、サイト側が「受付済み・プレイリスト掲載待ちまたは更新中」と表示。新規の重複送信は成立していない。再送しない https://www.mylonelysoulmusic.com/spotify-playlists/
 - HEARTH Studios シンク提出（sync）: 提出停止が継続（2026-12-13再確認、「Submissions are paused while we review」）。再開したら再評価 https://buildyourhearth.studio/music-artists.html
+
+- PlaylistPartner 追加提出（2026-12-14補填実行）: 当日枠10/10を使い切り新規0件（リセットは2026-12-15 13:00頃JST見込み）。次回候補（未提出・適合）: Atmospheric & Moody Indie（Gobi Desert Collective）／Bedroom Indie 🤍 (infp)（Mbti Music）／Indie Folk Vibes（Anima Mea Music）／Indie Folk chill - relaxing acoustic & folk（Dizzy Boy）／an Indie Music playlist（Stan Matthews）／Indie Folk Music（Spit It Out）／Indie Pop Radiance（Background Animal） https://playlistpartner.com/
+- Thursday Groove（FMじょうえつ）楽曲紹介: submitted 2026-12-14（音源送付前の問い合わせメール送信済み・返信待ち）。公式: ジャンル不問・国内外歓迎、音源は事前問い合わせのうえ送付、放送保証なし。文面は templates/pitches.md (y)。再送禁止 https://kurenai-king.hatenablog.com/entry/2026/12/12/104151
+- MusicMinutes 無料プレイリスト提出: pending（新規候補 2026-12-14・保留: 無料アカウント作成＝本人のパスワード設定が前提。無料枠は低優先で審査保証なし） https://www.musicminutes.co/submit-to-spotify-playlists-free
+- AshRaven Radio（状態更新 2026-12-14）: 無料・権利保持・非独占で条件はクリーンだが、必須申告（YouTube Content IDポリシーが monetize でブロックでないこと）が未確認のため保留継続。本人の実写写真（16:9・ジャケット不可）と Telegram チャンネル参加＋ユーザー名も必須と判明 https://ashravenmedia.com/submit.html
+- Indie Music Bus（状態更新 2026-12-14）: フォーム再入力済み（内容は保持）だが Cloudflare Turnstile が2回目も未通過で未送信。今日の一手として本人提示（本人がTurnstileを通して送信すれば完了） https://indiemusicbus.com/submit/
+- HEARTH Studios（状態更新）: 提出停止が継続（2026-12-14再確認）
