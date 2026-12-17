@@ -258,3 +258,7 @@
 - PlaylistPartner 見送り（2026-12-15）: Bedroom Indie (infp)／Indie Folk Vibes は直近更新日を確認できず、Indie Folk chill／an Indie Music playlist／Indie Pop Radiance は直近30日以内の更新でないため、新ルールの適合基準により未提出
 - SubmitLink（状態更新 2026-12-15）: 自動選択12件が各$5で合計$60表示、Total $0.00でないため提出せず（支払いなし）
 - HEARTH Studios（状態更新）: 提出停止が継続（2026-12-15再確認、月曜週次確認）
+
+- MUTE BREAK 次世代アーティスト発掘プロジェクト（ZIP-FM×Eggs×ぴあ）: presented 2026-12-17（今日の一手・本人判断: オーディション）。応募受付2026-12-06〜2027-02-07、ジャンル・人数・国籍・年齢不問。1次審査2027-02-08〜19、2次審査（ZIP-FM番組内で紹介・リスナー投票あり）2027-03-01〜14、ライブ審査2027-03-14@HeartLand（名古屋）。グランプリ: 賞金50万円＋レコーディング/MV制作サポート＋イベント出演機会。応募はEggs経由（Eggsアーティスト登録が前提）。 https://eggs.mu/community/audition/mutebreak
+- PlaylistPartner 追加提出（2026-12-17・新ルール上限5件、無料・確認文言あり・30日以内更新確認済み）: Country Roads - alt-country, americana, and folk for road trips（Jackson Harden、6,564）／I still believe in good songs（The Hand Editions、2,446）／UNDERRATED FOLK FOLKS（OG Music、1,727）／Chill Folk（Imperial Playlists、10,700）／Music Victory Folk（Music Victory、3,081）。再送禁止 https://playlistpartner.com/
+- SubmitLink（状態更新 2026-12-17）: indie folk候補16件を確認したが無料（$0.00）の候補はなく、最安の適合候補 Chill Indie Folk（Dominik Friedrich、6,728）は Total $3.00 表示のため提出せず（支払いなし）
