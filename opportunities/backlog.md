@@ -262,3 +262,9 @@
 - MUTE BREAK 次世代アーティスト発掘プロジェクト（ZIP-FM×Eggs×ぴあ）: presented 2026-12-17（今日の一手・本人判断: オーディション）。応募受付2026-12-06〜2027-02-07、ジャンル・人数・国籍・年齢不問。1次審査2027-02-08〜19、2次審査（ZIP-FM番組内で紹介・リスナー投票あり）2027-03-01〜14、ライブ審査2027-03-14@HeartLand（名古屋）。グランプリ: 賞金50万円＋レコーディング/MV制作サポート＋イベント出演機会。応募はEggs経由（Eggsアーティスト登録が前提）。 https://eggs.mu/community/audition/mutebreak
 - PlaylistPartner 追加提出（2026-12-17・新ルール上限5件、無料・確認文言あり・30日以内更新確認済み）: Country Roads - alt-country, americana, and folk for road trips（Jackson Harden、6,564）／I still believe in good songs（The Hand Editions、2,446）／UNDERRATED FOLK FOLKS（OG Music、1,727）／Chill Folk（Imperial Playlists、10,700）／Music Victory Folk（Music Victory、3,081）。再送禁止 https://playlistpartner.com/
 - SubmitLink（状態更新 2026-12-17）: indie folk候補16件を確認したが無料（$0.00）の候補はなく、最安の適合候補 Chill Indie Folk（Dominik Friedrich、6,728）は Total $3.00 表示のため提出せず（支払いなし）
+
+## 2026-12-18
+- PlaylistPartner 追加提出（2026-12-18・新ルール上限5件、無料・確認文言あり・30日以内更新確認済み）: Folk Rock（s a d p u p p y、820）／Indie Pop/Folk Mix（Vibes Paradise.、3,121）／Amazing Acoustic Artists - Chill Acoustic Artists（Chris、4,002）／Indie Pop Vibes（Supreme Playlists、31,366）／Happy Indie（Delli_travels、39,420）。再送禁止 https://playlistpartner.com/
+- Musicto（状態再確認 2026-12-18）: 2026-11-20 提出済み。再送禁止 https://www.musicto.com/submit-a-track/
+- Ziziq Republic Radio 楽曲提出: presented 2026-12-18（今日の一手・本人判断）。無料、全言語・全ジャンル歓迎、権利は保持、許諾は非独占・全世界の放送許可のみで取り下げ可、放送ロイヤリティは団体経由で支払われ減額されないと明記。ただし Terms に「with no fee payable to you by the station」とあり無償放送条項として自動提出せず。提出は WAV/320kbps MP3 アップロードまたはリンク、clean edit 推奨、ISRC 任意 https://radio.ziziqrepublic.com/submit
+- Musosoup（状態更新 2026-12-18）: 本日サマリーで新規オファー3件（Thestrive Magazine／songplode／TracktallyUk）。キャンペーンは継続中、オファー承諾は本人の判断。
