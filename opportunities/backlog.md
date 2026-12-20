@@ -268,3 +268,17 @@
 - Musicto（状態再確認 2026-12-18）: 2026-11-20 提出済み。再送禁止 https://www.musicto.com/submit-a-track/
 - Ziziq Republic Radio 楽曲提出: presented 2026-12-18（今日の一手・本人判断）。無料、全言語・全ジャンル歓迎、権利は保持、許諾は非独占・全世界の放送許可のみで取り下げ可、放送ロイヤリティは団体経由で支払われ減額されないと明記。ただし Terms に「with no fee payable to you by the station」とあり無償放送条項として自動提出せず。提出は WAV/320kbps MP3 アップロードまたはリンク、clean edit 推奨、ISRC 任意 https://radio.ziziqrepublic.com/submit
 - Musosoup（状態更新 2026-12-18）: 本日サマリーで新規オファー3件（Thestrive Magazine／songplode／TracktallyUk）。キャンペーンは継続中、オファー承諾は本人の判断。
+
+## 2026-12-19
+- PlaylistPartner 追加提出（2026-12-19・新ルール上限5件、無料・確認文言あり）: Support The (Indie) Arts（allisonleah、3,133）／Selected by Skili（skilimusic、1,503）／2026 | FEELS（Steve Marks Music、865）／easy on the road🎵（A.playlists、5,955）／Early Morning Songs（ChillTaffia、1,302）。再送禁止 https://playlistpartner.com/
+- Musosoup（状態更新 2026-12-19）: 新規オファー14件。キャンペーン継続中、オファー承諾は本人の判断。
+
+## 2026-12-20
+- PlaylistPartner 追加提出（2026-12-20・13:00ループ、新ルール上限5件、無料・確認文言あり）: Coastal Chords（Big Mac Records、8,077）／Pachamama Madre Terra（youmustbethechange、6,172）／songs for those who feel things too deeply（Anthem Falls、665）／acoustic autumn（eyereen、1,232）／Indie Folk Finds（Lennon、1,725）。再送禁止 https://playlistpartner.com/
+- KLOF Magazine 楽曲ピッチ（メール）: pending（2026-12-20・保留: MP3 320kbps のDLリンク＝第三者ホスト承認が必要）。提出先 submissions@klofmag.com、費用・権利譲渡・ロイヤリティフリーの記載なし
+- Discography 楽曲レビュー提出（インド）: pending（2026-12-20・保留: プレス写真1〜5点（1000px以上）が必須）。無料・全ジャンル（folk含む）・権利譲渡/ロイヤリティフリーの記載なし
+- Ear to the Ground Music 楽曲提出: pending（2026-12-20・保留: 提出はSubmitHub経由のみ）。公式FAQで folk/roots/indie rock 中心・提出は SubmitHub のみと確認。SubmitHub は本人のパスワード設定待ち https://www.eartothegroundmusic.co/faq/
+- Happy Mag 楽曲提出: 保留（2026-12-20確認: 利用規約にアップロードコンテンツへの worldwide, royalty-free, perpetual ライセンス条項があり停止条件に該当）。無料提出ポータル submit.happymag.tv は存在するが自動提出しない
+- Stubbornly Indie Radio 楽曲提出: 見送り（2026-12-20確認: royalty-free・perpetual 許諾のため停止条件に該当）
+- Musosoup（状態更新 2026-12-20）: 本日サマリーで新規オファー4件（Chill Lyrics／TJPL NEWS／Javi Radiobreo／Relive Footy）。キャンペーン継続中、オファー承諾は本人の判断。
+
