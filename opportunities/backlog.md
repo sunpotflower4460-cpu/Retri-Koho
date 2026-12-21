@@ -282,3 +282,9 @@
 - Stubbornly Indie Radio 楽曲提出: 見送り（2026-12-20確認: royalty-free・perpetual 許諾のため停止条件に該当）
 - Musosoup（状態更新 2026-12-20）: 本日サマリーで新規オファー4件（Chill Lyrics／TJPL NEWS／Javi Radiobreo／Relive Footy）。キャンペーン継続中、オファー承諾は本人の判断。
 
+## 2026-12-21
+- PlaylistPartner 追加提出（2026-12-21・新ルール上限5件、無料・確認文言あり・30日以内更新確認済み）: Daily Dose of Indie Pop（Dizzy Boy、22,352）／songs that have totally crushed me (saddest songs)（Systemic、32,235）／INDIE FOLK NOW 🎸（Cultural Bridge Indie Label、1,465）／Indie pop rocks 🎸（Abundant Playlists、36,646）／Happy Indie Vibes（Playlist Picasso、20,803）。再送禁止 https://playlistpartner.com/
+- PlaylistPartner 掲載確認（2026-12-21・月曜週次）: acoustic/singer songwriter tunes／a walk in the forest／Indie Roadtrip／Cozy Folk／Serendipity／Road Trip Music／Folk Flow／Indie Folk Finds（Marble Collective）／floating gently の9件は Spotify で Re:trip の収録なしを確認。mysoundMusic indie playlist は同名を確認できず未確認。
+- FolkRider Radio 楽曲提出: submitted 2026-12-21（無料、確認文言あり）。folk/singer-songwriter、リンクのみの第1段階、権利保持・非独占放送・撤回可。再送禁止 https://folkrider.com/ja/%e9%9f%b3%e6%a5%bd%e6%8a%95%e7%a8%bf/
+- HEARTH Studios（状態確認 2026-12-21・月曜週次）: 提出停止が継続。
+- Musosoup（状態更新 2026-12-21）: 本日サマリーで新規オファー4件（Boosted Music／DE OCHTENDSCHIJN／Muse Chronicle／INDIEOCLOCK）。キャンペーン継続中、オファー承諾は本人の判断。
