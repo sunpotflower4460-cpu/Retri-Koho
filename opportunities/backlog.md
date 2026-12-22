@@ -288,3 +288,9 @@
 - FolkRider Radio 楽曲提出: submitted 2026-12-21（無料、確認文言あり）。folk/singer-songwriter、リンクのみの第1段階、権利保持・非独占放送・撤回可。再送禁止 https://folkrider.com/ja/%e9%9f%b3%e6%a5%bd%e6%8a%95%e7%a8%bf/
 - HEARTH Studios（状態確認 2026-12-21・月曜週次）: 提出停止が継続。
 - Musosoup（状態更新 2026-12-21）: 本日サマリーで新規オファー4件（Boosted Music／DE OCHTENDSCHIJN／Muse Chronicle／INDIEOCLOCK）。キャンペーン継続中、オファー承諾は本人の判断。
+
+## 2026-12-22
+- PlaylistPartner 追加提出（2026-12-22・13:00ループ、新ルール上限5件、無料・確認文言あり）: Songwriter（FBP Music Publishing、2,944）／Slow Guitars（Gobi Desert Collective、26,454）／Acoustic Joy（bigtuneinmyroom、435）／Folk & Country Roadie Music（Roadie Music、624）／Discover Singer/Songwriters of Berlin（Robin Roll、796）。再送禁止 https://playlistpartner.com/
+- musicto プレイリスト提出: 提出済み扱い（2026-12-22確認）。公式条件は完全無料・リンク方式・Gateなし・権利譲渡等の文言なし。本デイリーで提出を試みたところ「既に提出済み（1曲1回のみ）」と表示され、過去に提出済みであることが判明。新規提出なし・再送禁止 https://www.musicto.com/submit-a-track/
+- AshRaven Radio 楽曲提出: pending（新規候補 2026-12-22・要確認: MP3の送付方法と16:9写真の必須可否）。公式: 提出無料・世界中から受付・権利保持 https://ashravenmedia.com/submit.html
+- John Lennon Songwriting Contest 2026 Session II: presented 2026-12-22（今日の一手・本人判断）。締切2026-12-31 23:59 PT、$30/曲・返金不可。支払いのため自動応募しない https://www.jlsc.com/
