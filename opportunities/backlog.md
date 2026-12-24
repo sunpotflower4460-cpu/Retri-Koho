@@ -298,3 +298,9 @@
 ## 2026-12-23
 - PlaylistPartner 追加提出（2026-12-23、新ルール上限5件、無料・確認文言あり）: Singer Song Writer（Monnison、1,053）／inspired indie.（inspired electronic、9,223）／Only Indie Pop 2025 - lofi bedroom pop（Thats Chill、3,889）／WEEKEND INDIE DISCOVERY POOL（OG Music、2,351）／On Your Radar（From the Strait、2,298）。いずれもSpotify最新追加が30日以内であることを提出前に確認。再送禁止 https://playlistpartner.com/
 - Musosoup 新規オファー 2026-12-22分: presented 2026-12-23（今日の一手・本人判断: オファー承諾）。新規オファー4件（Tune Oasis／Senocular Media／Curated Chaos X0／Breaking Sound Radio）。承諾時に支払いが発生する場合あり https://musosoup.com/
+
+## 2026-12-24
+- PlaylistPartner 追加提出（2026-12-24、新ルール上限5件、無料・確認文言あり）: SILENT STORMS - Atmospheric Singer / Songwriter.（Octopus Music、244）／Ethnic Indie Vibes 2026 - Dreamy Oasis Vibes（Ablozé Playlists、8,000）／Acoustic Chill - pop folk guitar songs（Mike Beating、887）／Tea Party Music（louis、471）／Greatest Acoustic Hits（KillerHedgehog、1,579）。再送禁止 https://playlistpartner.com/
+- Majestic Casual 楽曲提出: pending（新規候補 2026-12-24・保留: 未発表曲前提の可能性が高く既発曲の適合が未確認）
+- The Line of Best Fit 楽曲ピッチ: pending（新規候補 2026-12-24・保留: 第三者情報では発売前3〜4週間のピッチ前提とされ、既発曲の適合が公式未確認。料金・権利要求の記載は確認範囲でなし） https://www.thelineofbestfit.com/
+- Musosoup 新規オファー 2026-12-23分: presented 2026-12-24（今日の一手・本人判断: オファー承諾）。新規オファー1件（Indie Dock Music Blog）。承諾時に支払いが発生する場合あり https://musosoup.com/
