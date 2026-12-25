@@ -304,3 +304,6 @@
 - Majestic Casual 楽曲提出: pending（新規候補 2026-12-24・保留: 未発表曲前提の可能性が高く既発曲の適合が未確認）
 - The Line of Best Fit 楽曲ピッチ: pending（新規候補 2026-12-24・保留: 第三者情報では発売前3〜4週間のピッチ前提とされ、既発曲の適合が公式未確認。料金・権利要求の記載は確認範囲でなし） https://www.thelineofbestfit.com/
 - Musosoup 新規オファー 2026-12-23分: presented 2026-12-24（今日の一手・本人判断: オファー承諾）。新規オファー1件（Indie Dock Music Blog）。承諾時に支払いが発生する場合あり https://musosoup.com/
+| Nialler9 楽曲ピッチ（メール） | ブログ | なし | 無料 | 実施済み（2026-12-25 Muse送信・送信済み確認） | 公式Contactで無料メール提出を確認し、リンクのみでピッチ送信（19:12 JST）。本文に未確認のInstagramハンドルURLを1行含めた点は反省点。再送・追跡連絡はしない https://nialler9.com/contact/ |
+| Reyt Good Magazine (RGM) 楽曲提出 | ブログ | なし | 要確認 | 未着手（2026-12-25・保留: 公式提出経路・無料条件が未確認） | 英国の音楽マガジン。第三者まとめでは全ジャンル・レビュー型。公式条件が確認できたら再評価 https://rgm.press/ |
+| PlaylistPartner 2026-12-25 追加提出5件 | プレイリスト | なし | 無料 | 実施済み（2026-12-25） | INDIE DRIFT（11,801）／indie pop and dream pop vibes 2026（77,203）／indie pop - happy/chill（63,645）／Indie Rock Pops（28,227）／Indie Bliss（17,009）。いずれも確認文言あり・30日以内更新確認済み。再送禁止 https://playlistpartner.com/ |
