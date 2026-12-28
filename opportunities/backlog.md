@@ -307,3 +307,15 @@
 | Nialler9 楽曲ピッチ（メール） | ブログ | なし | 無料 | 実施済み（2026-12-25 Muse送信・送信済み確認） | 公式Contactで無料メール提出を確認し、リンクのみでピッチ送信（19:12 JST）。本文に未確認のInstagramハンドルURLを1行含めた点は反省点。再送・追跡連絡はしない https://nialler9.com/contact/ |
 | Reyt Good Magazine (RGM) 楽曲提出 | ブログ | なし | 要確認 | 未着手（2026-12-25・保留: 公式提出経路・無料条件が未確認） | 英国の音楽マガジン。第三者まとめでは全ジャンル・レビュー型。公式条件が確認できたら再評価 https://rgm.press/ |
 | PlaylistPartner 2026-12-25 追加提出5件 | プレイリスト | なし | 無料 | 実施済み（2026-12-25） | INDIE DRIFT（11,801）／indie pop and dream pop vibes 2026（77,203）／indie pop - happy/chill（63,645）／Indie Rock Pops（28,227）／Indie Bliss（17,009）。いずれも確認文言あり・30日以内更新確認済み。再送禁止 https://playlistpartner.com/ |
+
+## 2026-12-26
+- PlaylistPartner 追加提出（2026-12-26・13:00ループ、新ルール上限5件、無料・確認文言あり）: Bedroom Pop（IGNITE、24,242）／Everything Indie（Gobi Desert Collective、4,440）／Mellow Indie（Delli_travels、8,754）／Cozy Indie & Folk（unique playlists、21,909）／Soft Pop Hits（Music Outsider、2,877）。いずれもSpotify最新追加30日以内を確認。再送禁止 https://playlistpartner.com/
+- SubmitMusic.ca プレイリスト掲載（成果確定 2026-12-26）: 「New Artists - Dream Pop」に「Re:trip」が掲載・公開（2026-12-26 00:03着通知）。先の「New Artists - Indie Folk」に続く掲載。対応必須の手続きなし。再送禁止 https://www.submitmusic.ca/
+- Indieffusione（Noise Symphony）: pending（2026-12-26・13:00ループで追加、保留: 公式Termsで無料・非独占の期間限定プロモライセンスのみを確認したが、無料プロフィール作成のパスワード設定が本人の手番）
+
+## 2026-12-28
+- PlaylistPartner 追加提出（2026-12-28・先行分、新ルール上限5件、無料・確認文言あり）: dAiLy DoSe oF uNdErRaTeD PoP !🍹（OG Music、3,237）／INDIE POP 2026 🎸🎶（Arkhe Playlists、4,106）／CHILL HITS 2026（VIROL MUSIC、5,648）／MOST CHILL / POP / INDIE / DANCE 🌴（Rafael Starcevic、3,501）／Artist to Watch in 2026（MN、1,547）。再送禁止 https://playlistpartner.com/
+- PlaylistPartner 掲載確認（2026-12-28・月曜週次）: Happy Indie／Indie pop rocks／songs that have totally crushed me／Indie Pop Vibes／Daily Dose of Indie Pop／Happy Indie Vibes／Pop Acústico／Indie Folk Melodies／The Indie Star is Born（現名 ALT ROCK RISING）／Acoustic Folk Artists の10件は Spotify で Re:trip の収録なしを確認。
+- HEARTH Studios（状態確認 2026-12-28・月曜週次）: 提出停止が継続（「Music Submissions Temporarily Paused」）。
+- AshRaven Radio（状態確認 2026-12-28）: 公式提出ページのテキスト取得がファイアウォールでブロックされ、フォーム詳細は未確認のまま保留継続。
+- John Lennon Songwriting Contest 2026 Session II: presented 2026-12-28（今日の一手・本人判断、締切間近のため再提示）。締切2026-12-31 23:59 PT、$30/曲・返金不可。支払いのため自動応募しない https://www.jlsc.com/
