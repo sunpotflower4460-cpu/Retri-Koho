@@ -319,3 +319,13 @@
 - HEARTH Studios（状態確認 2026-12-28・月曜週次）: 提出停止が継続（「Music Submissions Temporarily Paused」）。
 - AshRaven Radio（状態確認 2026-12-28）: 公式提出ページのテキスト取得がファイアウォールでブロックされ、フォーム詳細は未確認のまま保留継続。
 - John Lennon Songwriting Contest 2026 Session II: presented 2026-12-28（今日の一手・本人判断、締切間近のため再提示）。締切2026-12-31 23:59 PT、$30/曲・返金不可。支払いのため自動応募しない https://www.jlsc.com/
+
+- PlaylistPartner 追加提出（2026-12-29、新ルール上限5件、無料・確認文言あり）: FUTUREPROOF PICKS（Futureproof、15,683）／Acoustic/Roots/Folk Delights（Spotify Delights、2,708）／Music Victory 🎶✌ Singer-songwriter🎙（Music Victory、1,957）／Music Glory 🌟 Singer-songwriter 🎙（Music Glory、1,343）。5件目は適合候補なしで未提出。再送禁止 https://playlistpartner.com/
+- AshRaven Radio（状態確認 2026-12-29）: 無料・権利保持・非独占放送許可を確認。ただし原盤MP3アップロード＋16:9実写写真＋Telegram参加/ユーザー名記入が必須のため自動提出せず保留 https://ashravenmedia.com/submit.html
+- NAYA Music Radio（2026-12-29）: 公式フォームは2027-01-08再開予定。再開後に条件を再確認して提出予定（保留）
+- GOATHEAD 2027（2026-12-29）: 無料の編集検討だがレコーディング契約の検討と一体のため保留
+- PlaylistDock 再ピッチ（2026-12-29）: 先行ピッチが30日間未審査のまま終了（不採用ではない）。無料の再ピッチ可否は本人の判断待ち
+- PlaylistPartner 追加提出（2026-12-30・13:00ループ、新ルール上限5件、無料・確認文言あり）: SIRENS AND STORYTELLERS - Singer Songwriter（Octopus Music、761）／MIDNIGHT SUN - Late Night Calm（Octopus Music、400）／INDIE RAIN - Fresh Indie Finds（Octopus Music、1,782）／360° : The Best Indie Music（Eric Alper、30,203）／Unique Vibes（Evgeny、782）。再送禁止 https://playlistpartner.com/
+- American Songwriter（新規候補 2026-12-30・保留）: 第三者まとめでは公式Contactの無料編集提出とされるが公式で条件未確認。公式コンテストは有料$15〜$35で対象外
+- Musosoup 新規オファー（2026-12-30）: Boostrin×2、RIOT Magazine×1。いずれも未承諾（承諾時に支払いが発生する場合があり、承諾は本人の判断のみ）
+- John Lennon Songwriting Contest 2026 Session II: presented 2026-12-30（今日の一手・本人判断、最終提示）。締切2026-12-31 23:59 PT＝2027-01-01 16:59 JST、$30/曲・返金不可。支払いのため自動応募しない https://www.jlsc.com/
